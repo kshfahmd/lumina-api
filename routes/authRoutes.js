@@ -16,7 +16,7 @@ const {
 } = require("../validators/authValidator");
 
 router.post("/register", validate(registerSchema), registerUser);
-router.post("/verifyemail", verifyEmail);
+router.put("/verifyemail/:token", verifyEmail);
 router.post("/login", validate(loginSchema), loginUser);
 router.post("/forgotpassword", validate(forgotPasswordSchema), forgotPassword);
 router.put(
